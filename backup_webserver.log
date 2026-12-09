@@ -1,0 +1,3 @@
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from hard link targets
+[2026-12-09_13-23-44] SUCESSO: Backup criado em /var/backups/webserver/backup_web_2026-12-09_13-23-44.tar.gz
